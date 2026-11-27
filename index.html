@@ -1,26 +1,68 @@
 <!doctype html>
-
-<html>
-  <head>
-    <title>Justin Uberti</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="manifest" href="/manifest.json">
-    <script src="bower_components/webcomponentsjs/webcomponents-lite.js"></script>
-    <link rel="import" href="src/homepage-app/homepage-app.html">
-    <style type="text/css">
-      body { margin: 0px; }
-    </style>
-  </head>
-  <body>
-    <homepage-app></homepage-app>
-    <script>
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-9588906-3', 'auto');
-ga('send', 'pageview');
-    </script>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1112">
+  <meta name="description" content="Justin Uberti on real-time audio, video, and voice AI. Talks, interviews, publications, and conference photography.">
+  <title>Justin Uberti</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="wordmark" href="./" aria-label="Justin Uberti, home"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>juberti.com</a>
+      <nav aria-label="Main navigation"><a href="talks.html">Talks</a><a href="publications.html">Publications</a><a href="./#photographs">Photos</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <img class="hero-photo" src="images/justin-on-stage.webp" width="1500" height="500" alt="Justin presenting at VapiCon in front of green and blue stage lights" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="name">Justin <br>Uberti</h1>
+          <p>I build real-time audio, video,<br>and voice AI.</p>
+        </div>
+        <p class="photo-credit">VapiCon · San Francisco · 2026</p>
+      </div>
+    </section>
+    <div class="wrap">
+      <div class="editorial">
+        <section aria-labelledby="speaking">
+          <h2 id="speaking">Talks <em>&amp;</em> interviews</h2>
+          <ul class="work-list">
+          <li><a href="https://vapi.ai/vapicon-2026/agenda"><span class="meta">VapiCon<span class="year">2026</span></span><span class="item-title">Skipping Turns: A More Responsive Architecture for Voice Agents</span></a></li>
+          <li><a href="https://aiinside.show/episode/the-future-of-voice-interaction-with-justin-uberti"><span class="meta">AI Inside<span class="year">2024</span></span><span class="item-title">The Future of Voice Interaction</span></a></li>
+          <li><a href="https://www.youtube.com/watch?v=E8C8ouiXHHk"><span class="meta">Google I/O<span class="year">2012</span></span><span class="item-title">WebRTC: Real-time Audio/Video and P2P in HTML5</span></a></li>
+          </ul>
+          <a class="more" href="talks.html">All 39 talks &amp; interviews</a>
+        </section>
+        <section aria-labelledby="writing">
+          <h2 id="writing">Publications</h2>
+          <ul class="work-list">
+          <li><a href="https://openai.com/index/continuous-voice-interaction-with-gpt-live/"><span class="meta">OpenAI<span class="year">2026</span></span><span class="item-title">How we built a realtime system for responsive voice AI in six months</span></a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc9628"><span class="meta">RFC 9628<span class="year">2025</span></span><span class="item-title">RTP Payload Format for VP9 Video</span></a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc9429"><span class="meta">RFC 9429<span class="year">2024</span></span><span class="item-title">JavaScript Session Establishment Protocol (JSEP)</span></a></li>
+          </ul>
+          <a class="more" href="publications.html">All publications</a>
+        </section>
+      </div>
+      <section class="photos" id="photographs" aria-labelledby="photo-heading">
+        <h2 id="photo-heading">On stage</h2>
+        <div class="gallery">
+          <figure><a href="images/vapicon-2026.webp"><img src="images/vapicon-2026.webp" width="1000" height="1333" alt="Justin beside the Skipping Turns slide on the VapiCon Builder Track stage" loading="lazy"></a><figcaption>VapiCon <span>Nov 2026</span></figcaption></figure>
+          <figure><a href="images/vapicon-2025.webp"><img src="images/vapicon-2025.webp" width="1200" height="675" alt="Justin presenting in front of his Three Questions slide at VapiCon" loading="lazy"></a><figcaption>VapiCon <span>Oct 2025</span></figcaption></figure>
+          <figure><a href="images/ai-dev-2025.webp"><img src="images/ai-dev-2025.webp" width="1200" height="800" alt="Justin demonstrating the Realtime API from the AI Dev 25 stage" loading="lazy"></a><figcaption>AI Dev ’25 <span>Mar 2025</span></figcaption></figure>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap bar">
+      <span class="signature">Justin Uberti</span>
+      <nav aria-label="Social profiles"><a class="social-x" href="https://x.com/juberti">X <span>@juberti</span></a><a href="https://open.spotify.com/user/juberti">Spotify</a><a href="https://www.linkedin.com/in/juberti">LinkedIn</a></nav>
+    </div>
+  </footer>
+</body>
 </html>
