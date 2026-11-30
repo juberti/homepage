@@ -3,70 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c1112">
+  <meta name="theme-color" content="#fcfcf9">
   <meta name="description" content="Justin Uberti on real-time audio, video, and voice AI. Talks, interviews, publications, and conference photography.">
   <title>Justin Uberti</title>
   <link rel="stylesheet" href="site.css">
-  <script src="talk-player.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="wrap bar">
       <a class="wordmark" href="./" aria-label="Justin Uberti, home"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>juberti.com</a>
-      <nav aria-label="Main navigation"><a href="talks.html">Talks</a><a href="publications.html">Publications</a></nav>
+      <nav aria-label="Main navigation">
+        <a href="talks.html">Talks</a>
+        <a href="publications.html">Publications</a>
+        <a href="about.html">About</a>
+      </nav>
     </div>
   </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="name">
-      <img class="hero-photo" src="images/justin-on-stage.webp" width="1500" height="500" alt="Justin presenting at VapiCon in front of green and blue stage lights" fetchpriority="high">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <h1 id="name">Justin <br>Uberti</h1>
-          <p>I build systems for live conversation.</p>
-        </div>
-        <p class="photo-credit">VapiCon · San Francisco · 2026</p>
-      </div>
+  <main id="main" class="wrap featured">
+    <section id="projects" class="intro" aria-labelledby="name">
+      <h1 id="name">Justin Uberti</h1>
+      <p class="lede">I build systems for <mark>live conversation.</mark></p>
+      <p>I led the <a href="https://www.rfc-editor.org/info/rfc9429">WebRTC</a> project at Google to bring audio and video calls to the browser. I now work on voice AI at OpenAI, where I led the systems design for <a href="https://openai.com/index/introducing-gpt-live/">GPT-Live</a>.</p>
+      <p>You can <a href="https://openai.com/index/continuous-voice-interaction-with-gpt-live/">read the engineering story</a> behind GPT-Live or check out my <a href="https://www.val.town/x/jubertioai/hello-live">Hello Live</a> demo app to get started with the Live API.</p>
     </section>
-    <div class="wrap featured">
+    <div class="directory">
       <section id="photographs" aria-labelledby="speaking">
-        <div class="section-heading">
-          <h2 id="speaking">Talks &amp; interviews</h2>
-          <a class="more" href="talks.html">All 39 talks &amp; interviews</a>
-        </div>
+        <h2 id="speaking">Talks &amp; interviews</h2>
+        <h3>Voice AI</h3>
         <ul class="work-list">
-          <li class="illustrated">
-            <a class="talk-photo" href="images/vapicon-2026.webp"><img src="images/vapicon-2026.webp" width="1000" height="1333" alt="Justin beside the Skipping Turns slide on the VapiCon Builder Track stage" loading="lazy"></a>
-            <a href="https://vapi.ai/vapicon-2026/agenda"><span class="item-title">Skipping Turns: A More Responsive Architecture for Voice Agents</span><span class="meta">VapiCon<span class="year">Nov 2026</span></span></a>
-          </li>
-          <li class="illustrated">
-            <a class="talk-photo" href="images/vapicon-2025.webp"><img src="images/vapicon-2025.webp" width="1200" height="675" alt="Justin presenting in front of his Three Questions slide at VapiCon" loading="lazy"></a>
-            <a href="https://www.youtube.com/watch?v=IzYycZJMHLQ"><span class="item-title">Technical Deep Dive: voice agents, architectures and turn detection</span><span class="meta">VapiCon<span class="year">Oct 2025</span></span></a>
-          </li>
-          <li class="illustrated">
-            <a class="talk-photo" href="images/ai-dev-2025.webp"><img src="images/ai-dev-2025.webp" width="1200" height="800" alt="Justin demonstrating the Realtime API from the AI Dev 25 stage" loading="lazy"></a>
-            <a href="https://www.youtube.com/watch?v=fHz6s0YmNFo"><span class="item-title">Introduction to the OpenAI Realtime API — workshop</span><span class="meta">AI Dev ’25, SF<span class="year">Mar 2025</span></span></a>
-          </li>
+          <li><a href="https://vapi.ai/vapicon-2026/agenda"><b>VapiCon 2026</b> Skipping Turns</a></li>
+          <li><a href="https://www.youtube.com/watch?v=IzYycZJMHLQ"><b>VapiCon 2025</b> Voice agents, architectures, and turn detection</a></li>
+          <li><a href="https://www.youtube.com/watch?v=fHz6s0YmNFo"><b>AI Dev 2025</b> Introduction to the OpenAI Realtime API</a></li>
         </ul>
+        <h3>WebRTC</h3>
+        <ul class="work-list">
+          <li><a href="https://www.youtube.com/watch?v=avtlQeaxd_I"><b>Kranky Geek 2019</b> WebRTC &amp; Stadia</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gV354kWh08o"><b>Kranky Geek 2018</b> WebRTC 1.0</a></li>
+          <li><a href="https://www.youtube.com/watch?v=PEXnbTyygi4"><b>Kranky Geek 2017</b> WebRTC Update</a></li>
+          <li><a href="https://www.youtube.com/watch?v=HCE3S1E5UwY"><b>Kranky Geek 2015</b> What’s Next for WebRTC?</a></li>
+          <li><a href="https://html5experts.jp/mganeko/15221/"><b>Google I/O 2015</b> Video Chat for Web, Android and iOS</a></li>
+          <li><a href="https://www.youtube.com/watch?v=GBAEG_RuqeE"><b>Kranky Geek 2014</b> WebRTC Update</a></li>
+          <li><a href="https://www.youtube.com/watch?v=PMH1vM-dSc0"><b>Google I/O 2014</b> Making Music Mobile with the Web</a></li>
+          <li><a href="https://www.youtube.com/watch?v=p2HzZkd2A40"><b>Google I/O 2013</b> Real-time Communication with WebRTC</a></li>
+          <li><a href="https://www.youtube.com/watch?v=E8C8ouiXHHk"><b>Google I/O 2012</b> WebRTC: Real-time Audio/Video and P2P in HTML5</a></li>
+        </ul>
+        <a class="more" href="talks.html">All talks &amp; interviews</a>
       </section>
       <section aria-labelledby="writing">
-        <div class="section-heading">
-          <h2 id="writing">Publications</h2>
-          <a class="more" href="publications.html">All publications</a>
-        </div>
+        <h2 id="writing">Publications</h2>
+        <h3>Voice AI</h3>
         <ul class="work-list">
-        <li><a href="https://openai.com/index/continuous-voice-interaction-with-gpt-live/"><span class="item-title">How we built a realtime system for responsive voice AI in six months</span><span class="meta">OpenAI<span class="year">2026</span></span></a></li>
-        <li><a href="https://datatracker.ietf.org/doc/draft-uberti-tsvwg-warp/"><span class="item-title">WebRTC Abridged Roundtrip Protocol (WARP)</span><span class="meta">IETF Internet-Draft<span class="year">2026</span></span></a></li>
-        <li><a href="https://www.rfc-editor.org/info/rfc9628"><span class="item-title">RTP Payload Format for VP9 Video</span><span class="meta">RFC 9628<span class="year">2025</span></span></a></li>
-        <li><a href="https://www.rfc-editor.org/info/rfc9429"><span class="item-title">JavaScript Session Establishment Protocol (JSEP)</span><span class="meta">RFC 9429<span class="year">2024</span></span></a></li>
+          <li><a href="https://openai.com/index/continuous-voice-interaction-with-gpt-live/">How we built GPT-Live</a></li>
         </ul>
+        <h3>WebRTC</h3>
+        <ul class="work-list">
+          <li><a href="https://datatracker.ietf.org/doc/draft-uberti-tsvwg-warp/">WebRTC Abridged Roundtrip Protocol (WARP)</a></li>
+          <li><a href="https://datatracker.ietf.org/doc/draft-hancke-webrtc-sped/">STUN Protocol for Embedding DTLS (SPED)</a></li>
+          <li><a href="https://datatracker.ietf.org/doc/draft-hancke-tsvwg-snap/">SCTP Negotiation Acceleration Protocol (SNAP)</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc9628"><b>RFC 9628</b> RTP payload format for VP9</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc9627"><b>RFC 9627</b> Layer Refresh Request (LRR)</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc9605"><b>RFC 9605</b> Secure Frame (SFrame)</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc9429"><b>RFC 9429</b> JavaScript Session Establishment Protocol (JSEP)</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc9335"><b>RFC 9335</b> Encrypting RTP header extensions and contributing sources</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc8863"><b>RFC 8863</b> ICE Patiently Awaiting Connectivity (ICE PAC)</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc8854"><b>RFC 8854</b> WebRTC forward error correction requirements</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc8838"><b>RFC 8838</b> Trickle ICE</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc8829"><b>RFC 8829</b> JSEP (superseded by RFC 9429)</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc8828"><b>RFC 8828</b> WebRTC IP address handling requirements</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc7741"><b>RFC 7741</b> RTP payload format for VP8</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc7639"><b>RFC 7639</b> The ALPN HTTP header field</a></li>
+          <li><a href="https://www.rfc-editor.org/info/rfc7635"><b>RFC 7635</b> STUN extension for third-party authorization</a></li>
+        </ul>
+        <a class="more" href="publications.html">All publications</a>
       </section>
     </div>
   </main>
   <footer class="footer">
     <div class="wrap bar">
-      <span class="signature">Justin Uberti</span>
-      <nav aria-label="Social profiles"><a class="social-x" href="https://x.com/juberti">X <span>@juberti</span></a><a href="https://www.linkedin.com/in/juberti">LinkedIn</a><a href="https://open.spotify.com/user/juberti">Spotify</a></nav>
+      <nav aria-label="Social profiles"><a class="social-x" href="https://x.com/juberti">X <span>@juberti</span></a><a href="https://www.linkedin.com/in/juberti">LinkedIn</a><a href="https://github.com/juberti">GitHub</a></nav>
     </div>
   </footer>
 </body>
