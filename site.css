@@ -42,6 +42,7 @@ h1, h2, .lede, .archive h3 { font-family: Georgia, "Times New Roman", serif; }
 .intro p { margin-top: 1rem; text-wrap: pretty; }
 .intro .lede { font-size: clamp(1.2rem, 2.7vw, 1.6rem); line-height: 1.35; }
 mark { padding-inline: .08em; background: linear-gradient(transparent 62%, var(--mint) 62%); }
+.about { max-width: calc(680px + 2 * var(--gutter)); }
 .about figure { margin: 1.75rem 0; }
 .about figure img { display: block; width: 100%; height: auto; }
 figcaption { color: var(--muted); margin-top: .35rem; font-size: .8125rem; }
