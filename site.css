@@ -45,7 +45,7 @@ mark { padding-inline: .08em; background: linear-gradient(transparent 62%, var(-
 .about figure { margin: 1.75rem 0; }
 .about figure img { display: block; width: 100%; height: auto; }
 figcaption { color: var(--muted); margin-top: .35rem; font-size: .8125rem; }
-.about p { max-width: 65ch; margin-top: 1rem; }
+.about p { margin-top: 1rem; }
 .intro a, .about p a { color: var(--green); }
 .featured { padding-block: clamp(2.25rem, 5vw, 4.5rem); }
 .directory { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3.5rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
