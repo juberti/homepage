@@ -44,7 +44,14 @@ h1, h2, .lede, .archive h3 { font-family: Georgia, "Times New Roman", serif; }
 mark { padding-inline: .08em; background: linear-gradient(transparent 62%, var(--mint) 62%); }
 .about { max-width: calc(680px + 2 * var(--gutter)); }
 .about figure { margin: 1.75rem 0; }
-.about figure img { display: block; width: 100%; height: auto; }
+.about figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.4 / 1;
+  object-fit: cover;
+  object-position: 75% center;
+}
 figcaption { color: var(--muted); margin-top: .35rem; font-size: .8125rem; }
 .about p { margin-top: 1rem; }
 .intro a, .about p a { color: var(--green); }
